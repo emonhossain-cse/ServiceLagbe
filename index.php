@@ -34,7 +34,7 @@ $stmt->close();
                 </div>
                 <nav class="nav-menu">
                     <ul>
-                        <li><a href="index.php" class="active">Home</a></li>
+                        <li><a href="index.php" class="active">Dashboard</a></li>
                         <li><a href="services.php">Services</a></li>
                         <li><a href="contact.php">Contact</a></li>
                         <li><a href="About-Us.html">About us</a></li>
